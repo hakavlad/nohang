@@ -1968,7 +1968,8 @@ def check_mem_swap_ex():
         return (SIGKILL, mem_info, mem_available, hard_threshold_min_swap_kb,
                 soft_threshold_min_swap_kb, swap_free, swap_total)
 
-    if (mem_available <= soft_threshold_min_mem_kb and
+    if (soft_mem_swap_checking_enabled and
+            mem_available <= soft_threshold_min_mem_kb and
             swap_free <= soft_threshold_min_swap_kb):
 
         mem_info = 'Memory status that requires corrective actions:\n  M' \
@@ -3501,6 +3502,11 @@ post_action_gui_notifications = conf_parse_bool(
     'post_action_gui_notifications')
 
 debug_threading = conf_parse_bool('debug_threading')
+
+# Older configurations omit this option and keep the soft trigger enabled.
+soft_mem_swap_checking_enabled = True
+if 'soft_mem_swap_checking_enabled' in config_dict:
+    soft_mem_swap_checking_enabled = conf_parse_bool('soft_mem_swap_checking_enabled')
 
 psi_checking_enabled = conf_parse_bool('psi_checking_enabled')
 
