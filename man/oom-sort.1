@@ -9,6 +9,14 @@ oom\-sort \- sort processes by oom_score
 \f[B]oom\-sort\f[R] is a script that sorts tasks by oom_score by
 default.
 \f[B]oom\-sort\f[R] is part of the \f[B]nohang\f[R] package.
+.PP
+\f[B]oom\-sort\f[R] reads \f[CR]oom_score\f[R] and
+\f[CR]oom_score_adj\f[R] from the kernel via \f[CR]/proc\f[R].
+Changes to nohang\[cq]s \f[CR]\[at]BADNESS_ADJ_*\f[R] rules affect only
+nohang\[cq]s own badness scores.
+To see those scores alongside the kernel values, run
+\f[CR]nohang \-\-config CONFIG \-\-tasks\f[R], replacing
+\f[CR]CONFIG\f[R] with the path to your nohang configuration file.
 .SH OPTIONS
 .SS \-h, \-\-help
 Show this help message and exit.
