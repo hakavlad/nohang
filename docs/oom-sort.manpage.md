@@ -9,6 +9,12 @@ oom-sort - sort processes by oom_score
 # DESCRIPTION
 **oom-sort** is a script that sorts tasks by oom_score by default. **oom-sort** is part of the **nohang** package.
 
+**oom-sort** reads `oom_score` and `oom_score_adj` from the kernel via
+`/proc`. Changes to nohang's `@BADNESS_ADJ_*` rules affect only nohang's
+own badness scores. To see those scores alongside the kernel values, run
+`nohang --config CONFIG --tasks`, replacing `CONFIG` with the path to
+your nohang configuration file.
+
 # OPTIONS
 
 #### -h, \--help
