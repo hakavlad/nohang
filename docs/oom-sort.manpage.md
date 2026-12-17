@@ -31,3 +31,12 @@ Sort by unit; available units: oom_score, oom_score_adj, UID, PID, Name, VmRSS, 
 
 # REPORTING BUGS
 Please direct questions and bug reports to <https://github.com/hakavlad/nohang/issues>.
+
+# AUTHOR
+Alexey Avramov <hakavlad@gmail.com>.
+
+# HOMEPAGE
+<https://github.com/hakavlad/nohang>
+
+# SEE ALSO
+psi-top(1), psi2log(1), nohang(8)
