@@ -343,7 +343,10 @@ max_victim_ancestry_depth = 3
 ##  Default value: 3
 
 print_statistics = True
-
+##  Log cumulative counts of corrective-action outcomes and related
+##  events since startup. The log timestamp marks when the summary
+##  was printed. Set to False to suppress the summary and keep live
+##  action logs.
 ##  Type: boolean; valid values: True | False
 ##  Default value: True
 
