@@ -148,6 +148,9 @@ env_cache_time = 300
 ##  5. Soft threshold (thresholds for sending the SIGTERM signal or
 ##                     implementing other soft corrective action)
 
+##  Set to False to disable soft actions based on RAM and swap thresholds.
+soft_mem_swap_checking_enabled = True
+
 soft_threshold_min_mem = 5 %
 ##  Type: float (with % or M); valid values: from the range [0; 50] %
 ##  Default value: 5 %
